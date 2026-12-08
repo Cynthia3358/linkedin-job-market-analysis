@@ -22,15 +22,12 @@ At least one tracked skill appeared in 76.5% of postings. Technical skills such 
 
 | Skills by Applicant Volume | Skills by Salary |
 |---|---|
-| ![Applicant Volume](figures/wordcloud_applications.png) | ![Salary](figures/wordcloud_salary.png) |
 
 ## 4. Model Development & Evaluation
 
 Compared Linear Regression, Ridge, Lasso, SVR, MLP, Decision Tree, Random Forest, XGBoost, and LightGBM against a mean baseline.
 
-![Model Development](figures/model_development.png)
-
-![Model Comparison](figures/model_comparison.png)
+<img width="1210" height="214" alt="image" src="https://github.com/user-attachments/assets/b0b0d06c-d7a4-4197-a06e-e3652cf645de" />
 
 ### Best Model Performance
 
@@ -47,7 +44,6 @@ Boosted trees generally outperformed linear models, suggesting the importance of
 
 ## 5. Explainable AI — SHAP
 
-![SHAP Beeswarm](figures/shap_beeswarm.png)
 
 - Seniority was the dominant salary predictor.
 - Pay period, company follower counts, and employee counts were also important predictors.
