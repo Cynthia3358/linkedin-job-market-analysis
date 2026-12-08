@@ -21,7 +21,8 @@ Analyzed 6,610 LinkedIn job postings to identify salary drivers, evaluate the pr
 At least one tracked skill appeared in 76.5% of postings. Technical skills such as machine learning, AWS, Spark, and Python were associated with higher observed median salaries.
 
 | Skills by Applicant Volume | Skills by Salary |
-|---|---|
+<img width="1180" height="312" alt="image" src="https://github.com/user-attachments/assets/e0a94f7d-8747-47ca-be8e-461f85b00d97" />
+
 
 ## 4. Model Development & Evaluation
 
@@ -79,7 +80,6 @@ Python · Pandas · NumPy · Scikit-learn · LightGBM · XGBoost · SHAP · Matp
 - SHAP attributions and observed skill–salary relationships do not establish causality.
 
 ## 10. Project Deliverables
-
 - [Final Project Poster](reports/final_poster.pdf)
 - [Project Report](reports/project_report.pdf)
 - [Machine Learning Notebook](notebooks/salary_ml_Par.ipynb)
