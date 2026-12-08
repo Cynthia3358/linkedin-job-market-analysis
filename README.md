@@ -80,9 +80,24 @@ Python · Pandas · NumPy · Scikit-learn · LightGBM · XGBoost · SHAP · Matp
 - SHAP attributions and observed skill–salary relationships do not establish causality.
 
 ## 10. Project Deliverables
-- [Final Project Poster](reports/final_poster.pdf)
-- [Project Report](reports/project_report.pdf)
-- [Machine Learning Notebook](notebooks/salary_ml_Par.ipynb)
+- [Final Project Poster]
+- [Project Abstract and Report]
+- [Machine Learning Notebook]
+
+## Installation
+
+Install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Project Workflow
+
+1. **Part A — Data Cleaning:** Integrate and preprocess the original datasets.
+2. **Part B — Feature Engineering:** Extract job description skills and generate skill-related features.
+3. **Part C — Model Development:** Train, evaluate, and interpret salary prediction models.
+4. **Part D — Business Analysis:** Investigate applicant interest and business implications.
 
 ## Acknowledgments
 
